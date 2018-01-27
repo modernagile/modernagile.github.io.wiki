@@ -1,6 +1,6 @@
-* author: Joshua Kerievsky
-* objective: Open people’s eyes to amazing Modern Agile behavior from famous companies.
-* duration: 30 minutes
+* Author: Joshua Kerievsky
+* Objective: Open people’s eyes to amazing Modern Agile behavior from famous companies.
+* Duration: 30 minutes
 * Make People Awesome: yes
 * Make Safety a Prerequisite: no
 * Experiment and Learn Rapidly: no
